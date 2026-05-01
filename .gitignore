@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+MQ2007/
+assignment2_env/
+assignment3_env/
+venv/
+*.egg-info/
+.env
